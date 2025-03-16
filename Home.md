@@ -12,10 +12,10 @@ Welcome to the study wiki!
 - 멍멍
 - 냐옹
 
+```c
 #include <stdio.h>
-int main()
-{
-	print f("Hello\n");
-	return 0;
-}
 
+int main() {
+    printf("Hello, World!\n");
+    return 0;
+}
